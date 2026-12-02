@@ -1,31 +1,22 @@
-# Lungelo Mhlongo — Personal CV Webpage
+# Lungelo Mhlongo — Portfolio
 
-Welcome to my personal online CV!  
-This project showcases my journey as an **aspiring Software Engineer**, highlighting my **technical skills, personal attributes, education**, and **projects** in a clean, modern webpage format.
+Personal portfolio for my HyperionDev Graduate Programme application, built with **React** and **Vite**.
 
----
+**Live site:** https://lungelo9723.github.io/MyCV/
 
-## Live Demo
-You can view the live version of this webpage here:  
-[View on GitHub Pages](https://lungelo9723.github.io/MyCV/) 
+## Sections
+About · Skills · Projects · Education & Certificates · Experience · Career Goals · Contact, plus a downloadable CV.
 
----
+## Run locally
+```bash
+npm install
+npm run dev      # start the dev server
+npm run build    # production build into dist/
+```
 
-## About This Project
-This webpage was designed as part of my **HyperionDev Software Development Bootcamp** to serve as an interactive CV and portfolio.  
-It introduces who I am, my background, and my aspirations in **front-end and back-end development**.
+## Editing content
+All text lives in `src/data.js` (profile, skills, projects, education, certificates, experience, goals). Styling is in `src/styles.css`; layout is in `src/App.jsx`.
 
-### Purpose
-- Present a professional and creative online CV.
-- Showcase web development skills using **HTML**, **CSS**, **JavaScript**, and **Bootstrap**.
-- Demonstrate responsive design and clean layout structure.
-
----
-
-## Technologies Used
-- **HTML5** — Structure and layout  
-- **CSS3** — Styling and responsiveness  
-- **Bootstrap 5** — Layout grid and UI components   
-
----
-
+## Deployment
+Pushing to `main` triggers `.github/workflows/deploy.yml`, which builds the site and publishes it to GitHub Pages.
+In the repo, go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions** (one-time setup).
